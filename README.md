@@ -38,8 +38,6 @@ The currently supported packages are:
 
 | CKAN version | Ubuntu version |
 | ------------ | -------------- |
-| 2.10         | 22.04 (jammy)  |
-| 2.11         | 22.04 (jammy)  |
 | 2.11         | 24.04 (noble)  |
 | 2.12         | 24.04 (noble)  |
 
